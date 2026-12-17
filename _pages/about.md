@@ -15,7 +15,8 @@ My research interests lie in ​​causal machine learning​​ and ​​socia
 Research Resources
 ======
 
-- [**TSC-FM Benchmark: Benchmarking Foundation Models for Time Series Classification**](https://tsc-fm.dmirlab.com/) — an open time series classification benchmark and leaderboard covering Standard and few-shot evaluation of foundation models across univariate and multivariate datasets. Explore the [evaluated foundation models](https://tsc-fm.dmirlab.com/methods), [leaderboard](https://tsc-fm.dmirlab.com/leaderboard), and [evaluation protocol](https://tsc-fm.dmirlab.com/evaluation).
+
+- [**TSC-FM Benchmark: Time Series Classification Benchmark for Foundation Models**](https://tsc-fm.dmirlab.com/) — an open time series classification benchmark and leaderboard covering Standard and low-shot evaluation of foundation models across 220 univariate and multivariate datasets. Explore the [Standard leaderboard](https://tsc-fm.dmirlab.com/leaderboard), [5-shot and 10-shot low-shot results](https://tsc-fm.dmirlab.com/leaderboard/low-shot), [220-dataset profile](https://tsc-fm.dmirlab.com/benchmarks), [capability map](https://tsc-fm.dmirlab.com/capability-map), [evaluated foundation models](https://tsc-fm.dmirlab.com/methods) (including [ChorusTIC](https://tsc-fm.dmirlab.com/methods/chorustic) and [TIC-FM](https://tsc-fm.dmirlab.com/methods/tic-fm)), [evaluation protocol](https://tsc-fm.dmirlab.com/evaluation), and [model submission portal](https://tsc-fm.dmirlab.com/submit).
 
 
 
